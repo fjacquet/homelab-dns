@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-25
+
+### Changed
+
+- Dependencies refreshed, including the webhook's pinned requirements; the ansible-lint cap in CI was removed.
+
 ## [0.1.1] - 2026-10-24
 
 ### Security
