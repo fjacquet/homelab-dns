@@ -22,7 +22,7 @@ jobs:
         run: uvx --from ansible ansible-galaxy collection install -r requirements.yml
 
       - name: Run ansible-lint
-        run: uvx --with "ansible-lint>=25,<26" ansible-lint
+        run: uvx ansible-lint
 
   yamllint:
     name: yamllint
